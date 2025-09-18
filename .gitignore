@@ -19,7 +19,6 @@ go.work
 
 # IDE specific files
 .idea/
-.vscode/
 *.swp
 *.swo
 
@@ -38,10 +37,10 @@ Thumbs.db
 /dist/
 
 # Local environment variables
-.env
-.env.local
 
 .opencode/
 
 opencode
 opencode.md
+config.bat
+node_modules
